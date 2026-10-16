@@ -1,0 +1,55 @@
+# ------------------------------------------------------------
+# Propriété TSMC / CMC : ne jamais publier
+# (bibliothèques de cellules standard sous accord de confidentialité)
+# ------------------------------------------------------------
+tcbn65gplus*.v
+*.lib
+*.lef
+*.captable
+*.qrc
+
+# Archives d'origine : contiennent la bibliothèque TSMC
+*.tar.gz
+
+# Fichiers dérivés de la bibliothèque (netlists mappées, délais, base Innovus)
+*_m.v
+*_pr.v
+*.sdf
+*.sdf.X
+*.dat/
+*.enc
+*.gds
+
+# ------------------------------------------------------------
+# Cadence : fichiers générés
+# ------------------------------------------------------------
+INCA_libs/
+xcelium.d/
+waves.shm/
+.simvision/
+.cadence/
+.nclaunch.*
+*.key
+*.log
+*.logv
+*.log[0-9]*
+*.cmd[0-9]*
+genus.cmd
+fv/
+outputs_*/
+reports_*/
+logs_*/
+*.vcd
+*.trn
+*.dsn
+
+# ------------------------------------------------------------
+# Système et éditeurs
+# ------------------------------------------------------------
+~$*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~

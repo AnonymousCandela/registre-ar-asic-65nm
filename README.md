@@ -16,6 +16,7 @@ Cours **GEN1333 — Conception de circuits intégrés** · Université du Québe
   <br><em>Layout du registre après placement et routage (Cadence Innovus)</em>
 </p>
 ---
+
 ## English summary
 
 A 4-bit multifunction address register (hold, shift left, synchronous clear, decrement by 3 modulo 16, parallel load) taken from VHDL RTL to physical layout through the full Cadence RTL-to-GDS flow in TSMC 65 nm CMOS.

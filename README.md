@@ -15,7 +15,15 @@ Cours **GEN1333 — Conception de circuits intégrés** · Université du Québe
   <img src="images/layout_innovus.png" alt="Layout du registre AR après placement et routage dans Innovus" width="520">
   <br><em>Layout du registre après placement et routage (Cadence Innovus)</em>
 </p>
+---
+English summary
 
+A 4-bit multifunction address register (hold, shift left, synchronous clear, decrement by 3 modulo 16, parallel load) taken from VHDL RTL to physical layout through the full Cadence RTL-to-GDS flow in TSMC 65 nm CMOS.
+
+Flow: functional simulation (NCSim/SimVision) → synthesis with SDC constraints (Genus) → post-synthesis simulation with SDF → place and route (Innovus) → post-layout simulation with real delays.
+Results: 22 standard cells, 16.8 µW total power, timing met at 100 MHz with +9.05 ns setup slack after routing; connectivity and geometry checks clean.
+
+Team project (4 students), Integrated Circuit Design (GEN1333), Université du Québec en Outaouais, Winter 2026
 ---
 
 ## Sommaire

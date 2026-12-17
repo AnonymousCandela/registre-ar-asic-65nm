@@ -15,7 +15,6 @@ Cours **GEN1333 — Conception de circuits intégrés** · Université du Québe
   <img src="images/layout_innovus.png" alt="Layout du registre AR après placement et routage dans Innovus" width="520">
   <br><em>Layout du registre après placement et routage (Cadence Innovus)</em>
 </p>
----
 
 ## English summary
 
